@@ -22,7 +22,7 @@ body {
 nav {
     background-color: #D7C3F4;
     padding: 10px 20px;
-    margin-bottom: 30px;
+    margin-bottom: 48px;
     border-radius: 5px;
     display: flex;
     justify-content: space-between;
@@ -33,8 +33,13 @@ nav ul {
     list-style: none;
     display: flex;
     justify-content: flex-end;
-    margin-left: auto;
+    margin: 0 0 0 auto;
+    padding: 0;
     gap: 20px;
+}
+
+nav li {
+    margin-bottom: 0;
 }
 
 nav .logo {
@@ -59,8 +64,11 @@ nav a:hover {
 h1 {
     color: #333;
     text-align: center;
+    margin-top: 8px;
     margin-bottom: 20px;
     font-size: 2.5em;
+    letter-spacing: 1px;
+    font-weight: 700;
 }
 
 p {
@@ -76,7 +84,8 @@ h2 {
 }
 
 .contact-form {
-    max-width: 600px;
+    max-width: none;
+    width: 100%;
     margin: 0;
 }
 
@@ -142,6 +151,220 @@ li {
     margin-top: 20px;
     padding: 15px;
     color: #555;
+}
+
+.home-about-btn {
+    display: inline-block;
+    background-color: #D7C3F4;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.home-about-btn:hover {
+    background-color: #511c74;
+}
+
+.home-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.home-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.home-text {
+    flex: 1;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-text p {
+    text-align: center;
+    font-size: 1.2em;
+    color: #555;
+    font-style: normal;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    line-height: 1.7;
+    max-width: 520px;
+}
+
+.home-image {
+    display: block;
+    width: 520px;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: 8px;
+}
+
+.home-intro-title {
+    font-size: 3em;
+    color: #511c74;
+    letter-spacing: 1px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.intro-center {
+    max-width: 780px;
+    margin: 34px auto 0;
+    padding: 0 10px;
+}
+
+.intro-center h2,
+.intro-center p {
+    text-align: left;
+}
+
+.intro-center p {
+    color: #5a5a5a;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.projects-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.project-card {
+    background-color: #f9f7fc;
+    border-left: 5px solid #D7C3F4;
+    border-radius: 8px;
+    padding: 16px 18px;
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 0 0 12px 0;
+    background-color: #ece6f6;
+}
+
+.project-card h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+.project-card p {
+    margin-bottom: 0;
+    text-align: left;
+}
+
+.project-title {
+    font-weight: 800;
+    color: #000;
+}
+
+.project-desc {
+    color: #5a5a5a;
+    line-height: 1.9;
+    text-align: left;
+}
+
+.contact-layout {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.contact-layout > * {
+    flex: 1;
+}
+
+.contact-left {
+    min-width: 260px;
+}
+
+.contact-right {
+    min-width: 260px;
+}
+
+.connect-title {
+    margin-top: 0;
+    margin-bottom: 8px;
+    text-align: left;
+    font-weight: 700;
+}
+
+.connect-text {
+    text-align: left;
+    color: #5a5a5a;
+    margin-bottom: 14px;
+}
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(110px, 1fr));
+    gap: 12px;
+}
+
+.social-card {
+    background-color: #f9f7fc;
+    border-radius: 10px;
+    padding: 16px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 110px;
+}
+
+.social-icon {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.social-name {
+    color: #000;
+    font-weight: 600;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .home-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .home-image {
+        width: 100%;
+    }
+
+    .projects-list {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-layout {
+        flex-direction: column;
+        gap: 12px;
+    }
 }
 
 
